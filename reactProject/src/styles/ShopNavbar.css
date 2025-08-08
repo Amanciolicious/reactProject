@@ -1,0 +1,44 @@
+.shop-navbar {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(220, 20, 60, 0.15);
+  padding: 1.5rem 2rem;
+  margin-bottom: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgba(220, 20, 60, 0.2);
+}
+.shop-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #DC143C; /* CDG red */
+  letter-spacing: 1px;
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  text-shadow: 0 2px 4px rgba(220, 20, 60, 0.3);
+  background: linear-gradient(135deg, #DC143C, #B91C3C);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+.shop-nav {
+  display: flex;
+  gap: 1.5rem;
+}
+.shop-nav-link {
+  color: #212b36;
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+.shop-nav-link.active, .shop-nav-link:hover {
+  background: #DC143C; /* CDG red */
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(220, 20, 60, 0.4);
+}

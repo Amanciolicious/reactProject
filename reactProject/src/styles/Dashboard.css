@@ -1,0 +1,98 @@
+.dashboard-container {
+  min-height: 100vh;
+  padding: 2rem;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  position: relative;
+}
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+.dashboard-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #212b36;
+}
+.dashboard-user {
+  font-size: 1rem;
+  color: #637381;
+}
+.dashboard-cards {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.dashboard-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 2rem;
+  min-width: 220px;
+  flex: 1;
+}
+.dashboard-card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #212b36;
+  margin-bottom: 0.5rem;
+}
+.dashboard-card-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #DC143C; /* CDG red */
+}
+.dashboard-tasks {
+  margin-top: 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 2rem;
+}
+.dashboard-tasks-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #212b36;
+  margin-bottom: 1rem;
+}
+.dashboard-tasks-list {
+  list-style: none;
+  padding: 0;
+}
+.dashboard-tasks-list li {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f4f6f8;
+  color: #637381;
+}
+.dashboard-tasks-list li:last-child {
+  border-bottom: none;
+}
+
+.dashboard-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.dashboard-action-btn {
+  background: #DC143C; /* CDG red */
+  color: white;
+  text-decoration: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(220, 20, 60, 0.4);
+}
+
+.dashboard-action-btn:hover {
+  background: #B91C3C; /* Darker CDG red */
+  color: white;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(220, 20, 60, 0.6);
+}
